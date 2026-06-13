@@ -17,12 +17,6 @@ function plugin_trademark_display_login() {
       $loginPicture = $themeInfo['login-logo'] . '&theme=' . $themeInfo['id'];
    }
 
-   if ($loginPicture && version_compare(GLPI_VERSION, '9.5.0', '<')) {
-      echo Html::css("/plugins/trademark/css/login.base.css", [
-         'version' => PLUGIN_TRADEMARK_VERSION,
-      ]);
-   }
-
    $timestamp = PluginTrademarkToolbox::getTimestamp();
 
    $cssUrl = "/plugins/trademark/front/login.css.php?_=$timestamp";

@@ -52,7 +52,7 @@ class PluginTrademarkToolbox {
    static public function savePicture($src, $uniq_prefix = null) {
       $basePath = GLPI_PLUGIN_DOC_DIR . "/trademark";
 
-      if (function_exists('Document::isPicture') && !Document::isPicture($src)) {
+      if (method_exists('Document', 'isPicture') && !Document::isPicture($src)) {
          return false;
       }
 
